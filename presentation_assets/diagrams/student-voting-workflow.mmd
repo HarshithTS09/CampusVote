@@ -1,0 +1,7 @@
+flowchart LR
+    S1["1. Student Login"] --> S2["2. Eligibility Check"]
+    S2 --> S3["3. View Active Elections"]
+    S3 --> S4["4. Select Candidate"]
+    S4 --> S5["5. Submit Ballot (POST + CSRF)"]
+    S5 --> S6["6. PDO Transaction (FOR UPDATE)"]
+    S6 --> S7["7. Mark has_voted=1 & Insert Ballot"]

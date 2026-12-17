@@ -1,0 +1,46 @@
+name: PHP Syntax & Automated Module Checks
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  php-checks:
+    runs-on: ubuntu-latest
+
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_ALLOW_EMPTY_PASSWORD: "yes"
+        ports:
+          - 3306:3306
+        options: >-
+          --health-cmd="mysqladmin ping -h 127.0.0.1"
+          --health-interval=10s
+          --health-timeout=5s
+          --health-retries=5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up PHP 8.2
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          extensions: pdo, pdo_mysql, gd, fileinfo, mbstring
+          coverage: none
+
+      - name: Run PHP syntax validation (php -l)
+        run: |
+          find . -name "*.php" -not -path "./vendor/*" -print0 | xargs -0 -n1 php -l
+
+      - name: Run automated CLI test suites (isolated temp DBs)
+        run: |
+          sed -i "s/'localhost'/'127.0.0.1'/g" config/database.php
+          php tests/phase3_security_test.php
+          php tests/phase4_audit_test.php
+          php tests/phase5_results_test.php

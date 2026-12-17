@@ -1,0 +1,7 @@
+flowchart TD
+    U["Student / Administrator"] --> B["Web Browser"]
+    B --> FE["HTML5, CSS3 & JavaScript Interface"]
+    FE --> AP["Apache Web Server (XAMPP)"]
+    AP --> PHP["Core PHP 8+ Application"]
+    PHP --> PDO["PDO Database Connectivity (Prepared Statements)"]
+    PDO --> DB[("MySQL / MariaDB Database (campusvote)")]

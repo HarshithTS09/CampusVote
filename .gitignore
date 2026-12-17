@@ -1,0 +1,35 @@
+# Environment & Local Config
+.env
+*.local.php
+
+# Logs & Runtime
+*.log
+error_log
+php_errors.log
+
+# Dependencies & Caches
+vendor/
+node_modules/
+.phpunit.result.cache
+
+# IDE & Editor
+.vscode/
+.idea/
+*.code-workspace
+*.sublime-workspace
+
+# OS Generated
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp
+*.bak
+
+# User-uploaded candidate photos (preserve directory & .htaccess)
+uploads/candidates/*
+!uploads/candidates/.htaccess
+
+# Database dumps / backups with local data
+*.sql.gz
+*backup*.sql

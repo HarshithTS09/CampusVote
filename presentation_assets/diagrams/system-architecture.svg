@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640">
+<rect width="1000" height="640" rx="12" fill="#F8FAFC"/>
+<text x="500" y="38" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#0F172A">CampusVote – 7-Layer System Architecture</text>
+<rect x="50" y="65" width="360" height="58" rx="10" fill="#0B1528" stroke="#2563EB" stroke-width="2"/>
+<text x="70" y="89" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#38BDF8">1. Users</text>
+<text x="70" y="110" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Student / Administrator</text>
+<rect x="440" y="65" width="510" height="58" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<text x="462" y="99" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#334155">Interacts with CampusVote over HTTP/HTTPS</text>
+<line x1="230" y1="123" x2="230" y2="141" stroke="#2563EB" stroke-width="2.5"/>
+<polygon points="224,135 236,135 230,143" fill="#2563EB"/>
+<rect x="50" y="144" width="360" height="58" rx="10" fill="#0B1528" stroke="#06B6D4" stroke-width="2"/>
+<text x="70" y="168" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#38BDF8">2. Client</text>
+<text x="70" y="189" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Web Browser</text>
+<rect x="440" y="144" width="510" height="58" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<text x="462" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#334155">Renders UI, holds HttpOnly session cookie, runs Chart.js</text>
+<line x1="230" y1="202" x2="230" y2="220" stroke="#2563EB" stroke-width="2.5"/>
+<polygon points="224,214 236,214 230,222" fill="#2563EB"/>
+<rect x="50" y="223" width="360" height="58" rx="10" fill="#0B1528" stroke="#2563EB" stroke-width="2"/>
+<text x="70" y="247" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#38BDF8">3. Presentation</text>
+<text x="70" y="268" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">HTML5, CSS3 &amp; JavaScript</text>
+<rect x="440" y="223" width="510" height="58" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<text x="462" y="257" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#334155">Responsive pages, forms, CSRF tokens, client UX</text>
+<line x1="230" y1="281" x2="230" y2="299" stroke="#2563EB" stroke-width="2.5"/>
+<polygon points="224,293 236,293 230,301" fill="#2563EB"/>
+<rect x="50" y="302" width="360" height="58" rx="10" fill="#0B1528" stroke="#1D4ED8" stroke-width="2"/>
+<text x="70" y="326" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#38BDF8">4. Web Server</text>
+<text x="70" y="347" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Apache Web Server (XAMPP)</text>
+<rect x="440" y="302" width="510" height="58" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<text x="462" y="336" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#334155">Routes PHP requests &amp; enforces uploads/.htaccess</text>
+<line x1="230" y1="360" x2="230" y2="378" stroke="#2563EB" stroke-width="2.5"/>
+<polygon points="224,372 236,372 230,380" fill="#2563EB"/>
+<rect x="50" y="381" width="360" height="58" rx="10" fill="#0B1528" stroke="#06B6D4" stroke-width="2"/>
+<text x="70" y="405" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#38BDF8">5. Application</text>
+<text x="70" y="426" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Core PHP 8+ Application</text>
+<rect x="440" y="381" width="510" height="58" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<text x="462" y="415" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#334155">Auth, RBAC, CSRF, voting transactions, audit &amp; results</text>
+<line x1="230" y1="439" x2="230" y2="457" stroke="#2563EB" stroke-width="2.5"/>
+<polygon points="224,451 236,451 230,459" fill="#2563EB"/>
+<rect x="50" y="460" width="360" height="58" rx="10" fill="#0B1528" stroke="#10B981" stroke-width="2"/>
+<text x="70" y="484" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#38BDF8">6. Data Access</text>
+<text x="70" y="505" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">PDO Database Connectivity</text>
+<rect x="440" y="460" width="510" height="58" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<text x="462" y="494" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#334155">Prepared statements, bound params, row-level locking</text>
+<line x1="230" y1="518" x2="230" y2="536" stroke="#2563EB" stroke-width="2.5"/>
+<polygon points="224,530 236,530 230,538" fill="#2563EB"/>
+<rect x="50" y="539" width="360" height="58" rx="10" fill="#0B1528" stroke="#2563EB" stroke-width="2"/>
+<text x="70" y="563" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#38BDF8">7. Persistence</text>
+<text x="70" y="584" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">MySQL / MariaDB Database</text>
+<rect x="440" y="539" width="510" height="58" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<text x="462" y="573" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#334155">8 InnoDB tables (departments, users, elections, votes...)</text>
+</svg>

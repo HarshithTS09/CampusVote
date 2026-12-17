@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 560" width="1160" height="560">
+<rect width="1160" height="560" rx="12" fill="#F8FAFC"/>
+<text x="580" y="34" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#0F172A">CampusVote – 8-Table Relational Schema (InnoDB / utf8mb4)</text>
+<rect x="30" y="58" width="235" height="130" rx="8" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.8"/>
+<rect x="30" y="58" width="235" height="30" rx="8" fill="#1D4ED8"/>
+<rect x="30" y="78" width="235" height="10" fill="#1D4ED8"/>
+<text x="42" y="78" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">1. departments</text>
+<text x="42" y="106" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#0F172A">PK id</text>
+<text x="42" y="124" font-family="Consolas, monospace" font-size="11.5" font-weight="400" fill="#475569">UQ department_name</text>
+<text x="42" y="142" font-family="Consolas, monospace" font-size="11.5" font-weight="400" fill="#475569">UQ department_code</text>
+<text x="42" y="160" font-family="Consolas, monospace" font-size="11.5" font-weight="400" fill="#475569">   created_at</text>
+<rect x="300" y="58" width="280" height="185" rx="8" fill="#FFFFFF" stroke="#0B1528" stroke-width="1.8"/>
+<rect x="300" y="58" width="280" height="30" rx="8" fill="#0B1528"/>
+<rect x="300" y="78" width="280" height="10" fill="#0B1528"/>
+<text x="312" y="78" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">2. users</text>
+<text x="312" y="106" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#0F172A">PK id</text>
+<text x="312" y="124" font-family="Consolas, monospace" font-size="11.5" font-weight="400" fill="#475569">   full_name</text>
+<text x="312" y="142" font-family="Consolas, monospace" font-size="11.5" font-weight="400" fill="#475569">UQ usn (nullable)</text>
+<text x="312" y="160" font-family="Consolas, monospace" font-size="11.5" font-weight="400" fill="#475569">UQ email</text>
+<text x="312" y="178" font-family="Consolas, monospace" font-size="11.5" font-weight="400" fill="#475569">   password_hash</text>
+<text x="312" y="196" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#0F172A">FK department_id</text>
+<text x="312" y="214" font-family="Consolas, monospace" font-size="11.5" font-weight="400" fill="#475569">   role, is_active</text>
+<rect x="615" y="58" width="260" height="165" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+<rect x="615" y="58" width="260" height="30" rx="8" fill="#2563EB"/>
+<rect x="615" y="78" width="260" height="10" fill="#2563EB"/>
+<text x="627" y="78" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">3. elections</text>
+<text x="627" y="106" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#0F172A">PK id</text>
+<text x="627" y="124" font-family="Consolas, monospace" font-size="11.5" font-weight="400" fill="#475569">   title, description</text>
+<text x="627" y="142" font-family="Consolas, monospace" font-size="11.5" font-weight="400" fill="#475569">   start_datetime</text>
+<text x="627" y="160" font-family="Consolas, monospace" font-size="11.5" font-weight="400" fill="#475569">   end_datetime</text>
+<text x="627" y="178" font-family="Consolas, monospace" font-size="11.5" font-weight="400" fill="#475569">   status (draft..published)</text>
+<text x="627" y="196" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#0F172A">FK created_by</text>
+<rect x="910" y="58" width="220" height="150" rx="8" fill="#FFFFFF" stroke="#D97706" stroke-width="1.8"/>
+<rect x="910" y="58" width="220" height="30" rx="8" fill="#D97706"/>
+<rect x="910" y="78" width="220" height="10" fill="#D97706"/>
+<text x="922" y="78" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">7. login_attempts</text>
+<text x="922" y="106" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#0F172A">PK id</text>
+<text x="922" y="124" font-family="Consolas, monospace" font-size="11.5" font-weight="400" fill="#475569">UQ identifier_hash</text>
+<text x="922" y="142" font-family="Consolas, monospace" font-size="11.5" font-weight="400" fill="#475569">UQ ip_address</text>
+<text x="922" y="160" font-family="Consolas, monospace" font-size="11.5" font-weight="400" fill="#475569">   failed_attempts</text>
+<text x="922" y="178" font-family="Consolas, monospace" font-size="11.5" font-weight="400" fill="#475569">   locked_until</text>
+<rect x="30" y="290" width="250" height="165" rx="8" fill="#FFFFFF" stroke="#D97706" stroke-width="1.8"/>
+<rect x="30" y="290" width="250" height="30" rx="8" fill="#D97706"/>
+<rect x="30" y="310" width="250" height="10" fill="#D97706"/>
+<text x="42" y="310" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">8. audit_logs</text>
+<text x="42" y="338" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#0F172A">PK id</text>
+<text x="42" y="356" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#0F172A">FK admin_user_id</text>
+<text x="42" y="374" font-family="Consolas, monospace" font-size="11.5" font-weight="400" fill="#475569">   action, entity_type</text>
+<text x="42" y="392" font-family="Consolas, monospace" font-size="11.5" font-weight="400" fill="#475569">   entity_id, details</text>
+<text x="42" y="410" font-family="Consolas, monospace" font-size="11.5" font-weight="400" fill="#475569">   ip_address, created_at</text>
+<rect x="310" y="290" width="255" height="165" rx="8" fill="#FFFFFF" stroke="#10B981" stroke-width="1.8"/>
+<rect x="310" y="290" width="255" height="30" rx="8" fill="#10B981"/>
+<rect x="310" y="310" width="255" height="10" fill="#10B981"/>
+<text x="322" y="310" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">5. voter_eligibility</text>
+<text x="322" y="338" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#0F172A">PK id</text>
+<text x="322" y="356" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#0F172A">FK election_id</text>
+<text x="322" y="374" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#0F172A">FK user_id</text>
+<text x="322" y="392" font-family="Consolas, monospace" font-size="11.5" font-weight="400" fill="#475569">   has_voted (0|1)</text>
+<text x="322" y="410" font-family="Consolas, monospace" font-size="11.5" font-weight="400" fill="#475569">   voted_at</text>
+<rect x="595" y="290" width="255" height="165" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+<rect x="595" y="290" width="255" height="30" rx="8" fill="#2563EB"/>
+<rect x="595" y="310" width="255" height="10" fill="#2563EB"/>
+<text x="607" y="310" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">4. candidates</text>
+<text x="607" y="338" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#0F172A">PK id</text>
+<text x="607" y="356" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#0F172A">FK election_id</text>
+<text x="607" y="374" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#0F172A">FK user_id (NULL)</text>
+<text x="607" y="392" font-family="Consolas, monospace" font-size="11.5" font-weight="400" fill="#475569">   candidate_name</text>
+<text x="607" y="410" font-family="Consolas, monospace" font-size="11.5" font-weight="400" fill="#475569">   manifesto, photo</text>
+<rect x="880" y="290" width="250" height="165" rx="8" fill="#FFFFFF" stroke="#0B1528" stroke-width="1.8"/>
+<rect x="880" y="290" width="250" height="30" rx="8" fill="#0B1528"/>
+<rect x="880" y="310" width="250" height="10" fill="#0B1528"/>
+<text x="892" y="310" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">6. votes (Anonymous)</text>
+<text x="892" y="338" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#0F172A">PK id</text>
+<text x="892" y="356" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#0F172A">FK election_id</text>
+<text x="892" y="374" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#0F172A">FK candidate_id</text>
+<text x="892" y="392" font-family="Consolas, monospace" font-size="11.5" font-weight="400" fill="#475569">UQ anonymous_ballot_ref</text>
+<text x="892" y="410" font-family="Consolas, monospace" font-size="11.5" font-weight="400" fill="#475569">   created_at (NO user_id)</text>
+<line x1="265" y1="120" x2="300" y2="120" stroke="#2563EB" stroke-width="2"/>
+<line x1="580" y1="120" x2="615" y2="120" stroke="#2563EB" stroke-width="2"/>
+<line x1="850" y1="370" x2="880" y2="370" stroke="#0B1528" stroke-width="2"/>
+<rect x="30" y="485" width="1100" height="48" rx="8" fill="#ECFDF5" stroke="#10B981" stroke-width="1.2"/>
+<text x="580" y="514" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#065F46">Ballot Separation by Schema: `votes` omits `user_id` and `voter_eligibility` omits `candidate_id` &amp; `anonymous_ballot_reference`.</text>
+</svg>

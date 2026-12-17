@@ -1,0 +1,7 @@
+flowchart LR
+    L1["Submit Credentials"] --> L2["CSRF & Rate Limit"]
+    L2 --> L3["Fetch User by USN/Email"]
+    L3 --> L4["password_verify()"]
+    L4 --> L5["Check is_active=1"]
+    L5 --> L6["Regenerate Session ID"]
+    L6 --> L7["Role Redirect"]

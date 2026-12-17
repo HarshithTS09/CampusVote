@@ -1,0 +1,10 @@
+erDiagram
+    departments ||--o{ users : "department_id (SET NULL)"
+    users ||--o{ elections : "created_by (RESTRICT)"
+    users ||--o{ candidates : "user_id (SET NULL)"
+    users ||--o{ voter_eligibility : "user_id (CASCADE)"
+    users ||--o{ audit_logs : "admin_user_id (SET NULL)"
+    elections ||--o{ candidates : "election_id (CASCADE)"
+    elections ||--o{ voter_eligibility : "election_id (CASCADE)"
+    elections ||--o{ votes : "election_id (CASCADE)"
+    candidates ||--o{ votes : "candidate_id, election_id (CASCADE)"
